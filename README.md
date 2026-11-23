@@ -16,13 +16,4 @@ Current:
 Formerly:
 - [NSF Expeditions "Mind in Vitro"](https://mindinvitro.illinois.edu/publications) / [Illinois IGB](https://www.igb.illinois.edu/) (Undergraduate Researcher)
 - [Correlation Ventures](https://correlationvc.com/) (Machine Learning Intern)
-
-
-Profiles:
-- [LinkedIn](https://www.linkedin.com/in/evanfcoats/)
-- [Spotify](https://open.spotify.com/user/hapev?si=437ce61093384b28)
-- [Scholar](https://scholar.google.com/citations?user=qPszEk0AAAAJ)
-- [LessWrong](https://www.lesswrong.com/users/ecstasis)
-- [X](https://x.com/3cstasis)
-
   
