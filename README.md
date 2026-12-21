@@ -10,10 +10,10 @@ Dynamical systems theory for interpretable machine learning; Event-based spiking
 Check out my reading/art list here: [Singularity Reading Club](https://github.com/AI-Alignment-UIUC/Singularity-Reading-Club/blob/main/README.md)
 
 Current:
-- [AI Alignment @ Illinois](https://aialignmentillinois.org/) (Co-Founder, Research Director)
 - [Siebel School for Computer Science](https://siebelschool.illinois.edu/) / [Engelken Lab](https://rainerengelken.github.io) (Graduate Researcher)
 
 Formerly:
+- [AI Alignment @ Illinois](https://aialignmentillinois.org/) (Co-Founder)
 - [NSF Expeditions "Mind in Vitro"](https://mindinvitro.illinois.edu/publications) / [Illinois IGB](https://www.igb.illinois.edu/) (Undergraduate Researcher)
 - [Correlation Ventures](https://correlationvc.com/) (Machine Learning Intern)
   
