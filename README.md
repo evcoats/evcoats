@@ -15,6 +15,6 @@ Current:
 
 Formerly:
 - [AI Alignment @ Illinois](https://aialignmentillinois.org/) (Co-Founder)
-- [NSF Expeditions "Mind in Vitro"]([https://mindinvitro.illinois.edu/publication](https://mindinvitro.org/) / [Illinois IGB](https://www.igb.illinois.edu/) (Undergraduate Researcher)
+- [NSF Expeditions "Mind in Vitro"](https://mindinvitro.org/) / [Illinois IGB](https://www.igb.illinois.edu/) (Undergraduate Researcher)
 - [Correlation Ventures](https://correlationvc.com/) (Machine Learning Intern)
   
