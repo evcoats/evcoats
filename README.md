@@ -11,9 +11,10 @@ Check out my reading/art list here: [Singularity Reading Club](https://github.co
 
 Current:
 - [Siebel School for Computer Science](https://siebelschool.illinois.edu/) / [Engelken Lab](https://rainerengelken.github.io) (Graduate Researcher)
+- [Existential Risk Laboratory](https://xrisk.uchicago.edu/risk-ai.html) Symposium Organizer
 
 Formerly:
 - [AI Alignment @ Illinois](https://aialignmentillinois.org/) (Co-Founder)
-- [NSF Expeditions "Mind in Vitro"](https://mindinvitro.illinois.edu/publications) / [Illinois IGB](https://www.igb.illinois.edu/) (Undergraduate Researcher)
+- [NSF Expeditions "Mind in Vitro"]([https://mindinvitro.illinois.edu/publication](https://mindinvitro.org/) / [Illinois IGB](https://www.igb.illinois.edu/) (Undergraduate Researcher)
 - [Correlation Ventures](https://correlationvc.com/) (Machine Learning Intern)
   
