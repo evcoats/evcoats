@@ -11,7 +11,7 @@ Check out my reading/art list here: [Singularity Reading Club](https://github.co
 
 Current:
 - [Siebel School for Computer Science](https://siebelschool.illinois.edu/) / [Engelken Lab](https://rainerengelken.github.io/research/) (Graduate Researcher)
-- [Existential Risk Laboratory](https://xrisk.uchicago.edu/risk-ai.html) (Co-Chair: [Chicago Symposium on AI Alignment](https://chicagoalignment.com))
+- [Existential Risk Laboratory](https://xrisk.uchicago.edu/risk-ai.html) (Organizer: [Chicago Symposium on AI Alignment](https://chicagoalignment.com))
 
 Formerly:
 - [AI Alignment @ Illinois](https://aialignmentillinois.org/) (Co-Founder)
